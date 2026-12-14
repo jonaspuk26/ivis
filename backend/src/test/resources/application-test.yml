@@ -1,0 +1,13 @@
+# Testų profilis: atskira duomenų bazė ivis_test (niekada – ivis). Žr. README.
+spring:
+  datasource:
+    url: ${IVIS_TEST_DB_URL:jdbc:mysql://127.0.0.1:3306/ivis_test?useUnicode=true&characterEncoding=UTF-8&connectionTimeZone=UTC&serverTimezone=UTC&allowPublicKeyRetrieval=true&useSSL=false}
+    username: ${IVIS_TEST_DB_USER:ivis}
+    password: ${IVIS_TEST_DB_PASSWORD:ivis-dev}
+  flyway:
+    # Testams reikia valyti schemą prieš kiekvieną testą (DbReset).
+    clean-disabled: false
+
+ivis:
+  worker-enabled: false
+  outbox-file: target/test-outbox.jsonl

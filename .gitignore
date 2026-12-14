@@ -1,0 +1,21 @@
+# Java / Maven
+backend/target/
+backend/data/
+*.class
+
+# Node
+node_modules/
+
+# Local demo databases and outboxes (generated at runtime)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
